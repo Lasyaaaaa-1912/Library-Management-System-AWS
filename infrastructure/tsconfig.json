@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "skipLibCheck": true,
+    "noEmitOnError": false,
+    "lib": [
+      "es2022"
+    ],
+    "declaration": true,
+    "strict": false,
+    "noImplicitAny": false
+  }
+}
